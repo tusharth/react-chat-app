@@ -1,0 +1,21 @@
+.container {
+  padding: 0.5rem
+}
+
+.container .text-start, .container .text-end {
+  width: 100%;
+}
+
+.inner-cont {
+  border: 2px solid;
+  height: 70vh;
+  overflow: scroll;
+  padding: 1.5rem;
+}
+
+.container .form-elements .form-label {
+  display: none;
+}
+.container .form-elements, .container .form-elements .btn-submit {
+  margin-top: 0.5rem
+}
